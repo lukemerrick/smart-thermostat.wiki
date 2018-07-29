@@ -1,4 +1,4 @@
-It takes some configuration to get the Pi ready to roll as a thermostat.
+It takes some configuration to get the Pi ready to roll as a thermostat. Pretty much all commands require sudo privileges.
 ### Loading the OS onto the pi
 1. Write the image to the ssd.
    - `dd if=/path/to/raspberrypi.img of=/dev/mmcblk0 status=progress bs=4096`
